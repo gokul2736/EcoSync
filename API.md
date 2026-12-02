@@ -5,12 +5,11 @@
 
 | Project Detail | Information |
 |---|---|
-| Project Name | EcoSync |
+| Project Name | EcoSync An Oil-Palm-Focused Geospatial Weather Intelligence and Time-Series Forecasting Platform |
 | Domain | Artificial Intelligence, Machine Learning, Time-Series Analysis and Forecasting |
 | Application Domain | Precision Agriculture – Oil Palm |
 | Institution | Saveetha Engineering College |
 | Department | Artificial Intelligence and Machine Learning |
-| Project Developer | Markandeyan Gokul |
 | Primary Study Region | Oil-palm plantation near Tirupati, Andhra Pradesh, India |
 | Proposed Data Provider | India Meteorological Department (IMD) |
 
@@ -459,21 +458,7 @@ The project respectfully requests the institution's assistance with the followin
 
 The project team is willing to comply with all applicable data-access policies, usage restrictions and attribution requirements.
 
-## 11. Clarifications Requested from IMD
-
-The following questions are proposed for communication with IMD:
-
-1. Is AWS/ARG historical observation data available for the Tirupati region and nearby districts?
-2. What is the maximum historical period available for the requested parameters?
-3. Is daily rainfall data available at station level?
-4. Are temperature, humidity, wind and atmospheric pressure observations available through the API?
-5. Is there an approved API-access process for undergraduate academic research projects?
-6. Can access be facilitated through the institution rather than an individual student account?
-7. Are there any restrictions on storing, processing or displaying retrieved datasets in an academic research application?
-8. Are historical datasets available for download if API access is not granted?
-9. What are the applicable citation and attribution requirements?
-
-## 12. Expected Project Deliverables
+## 11. Expected Project Deliverables
 
 The expected deliverables are:
 
@@ -489,7 +474,7 @@ The expected deliverables are:
 - Agricultural indicators derived from meteorological information.
 - Technical documentation describing data sources, methodology and limitations.
 
-## 13. Future Development
+## 12. Future Development
 
 After establishing the weather-data pipeline, EcoSync may be extended through:
 
@@ -539,6 +524,8 @@ Government of India – Oil-palm-related parliamentary material:
 
 https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS31_a2t1Qy.pdf?source=lsapps
 
+https://www.3foilpalm.com/technology
+
 ---
 
 ## 16. Project Declaration
@@ -549,14 +536,8 @@ All data acquisition, model development, evaluation and integration activities w
 
 **Submitted by:**
 
-**Markandeyan Gokul**  
+**Markandeyan Gokul** | **Popuri Sahithya**
 B.Tech – Artificial Intelligence and Machine Learning  
 Saveetha Engineering College
 
-**Project:** EcoSync – Oil-Palm-Focused Geospatial Weather Intelligence and Time-Series Forecasting Platform
-
-**Date:** ____________________
-
-**Faculty Guide:** ____________________
-
-**Institutional Approval:** ____________________
+=
