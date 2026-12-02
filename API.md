@@ -536,7 +536,7 @@ All data acquisition, model development, evaluation and integration activities w
 
 **Submitted by:**
 
-**Markandeyan Gokul** | **Popuri Sahithya**
+**Markandeyan Gokul** | **Popuri Sahithya**  
 B.Tech – Artificial Intelligence and Machine Learning  
 Saveetha Engineering College
 
