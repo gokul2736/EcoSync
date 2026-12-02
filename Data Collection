@@ -46,6 +46,7 @@ The project distinguishes between:
 
 This separation supports transparent data provenance, validation and reproducibility.
 
+
 ### 5. Data Validation
 
 Before analytical integration, the geographical survey data will be checked for:
@@ -58,4 +59,4 @@ Before analytical integration, the geographical survey data will be checked for:
 
 The original survey files will be preserved separately from processed datasets.
 
-
+![Farm Base Map](https://github.com/gokul2736/EcoSync/blob/main/farm_base_map_v0_1.png?raw=true)
