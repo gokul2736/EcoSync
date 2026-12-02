@@ -59,4 +59,6 @@ Before analytical integration, the geographical survey data will be checked for:
 
 The original survey files will be preserved separately from processed datasets.
 
-![Farm Base Map](https://github.com/gokul2736/EcoSync/blob/main/farm_base_map_v0_1.png?raw=true)
+<p align="center">
+  <img src="farm_base_map_v0_1.png" alt="Farm Base Map" width="600">
+</p>
